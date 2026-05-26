@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset='utf-8'>
+        <meta http-equiv='X-UA-Compatible' content='IE=edge'>
+        <title> Renda</title>      
+    </head>
+    <body>
+		<h1><div id="show"></div></h1><br>
+		<label> Sua renda mensal</label>
+		<input type="text" id="r"><br>
+       <button onclick="calc()">Calcular</button><br>
+	 
+	 <br>
+	 <br>
+	 
+	  <label> essencial:</label><div id="es"></div><br>
+	  <label> emergencia:</label><div id="em"></div><br>
+	  <label> O que você quiser:</label><div id="wh"></div>
+	   
+	   	<script type="text/javascript" language="javascript">
+	
+			function calc(){
+				var renda = document.getElementById("r").value;
+				
+				
+				var essencial = renda*0.5;
+				var emergencia = renda*0.4;
+				var whatever =	renda*0.1;
+		
+				
+				document.getElementById("es").innerHTML = essencial;
+				document.getElementById("em").innerHTML = emergencia;
+				document.getElementById("wh").innerHTML = whatever;
+
+			}
+		 
+		</script>
+    </body>
+</html>

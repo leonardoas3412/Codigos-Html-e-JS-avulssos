@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset='utf-8'>
+    <meta http-equiv='X-UA-Compatible' content='IE=edge'>
+    <title>Page Title</title>
+    <meta name='viewport' content='width=device-width, initial-scale=1'>
+    <link rel='stylesheet' type='text/css' media='screen' href='main.css'>
+    <script>
+        //var op = "INSERT INTO tbnotas VALUES(NULL,19, 'LOREM IPSUM', '2024-05-30 05:38:46')";
+         var note = " Lorem ipsum dolor";
+        for (let index = 0; index < 6000; index++) {
+            document.write( "INSERT INTO tbnotas VALUES(NULL,19, '"+note+"', '2024-05-30 05:38:46'); <br>");
+        }
+    </script>
+</head>
+<body >
+    <div  id="main"></div>
+</body>
+</html>

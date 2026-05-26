@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset='utf-8'>
+        <meta http-equiv='X-UA-Compatible' content='IE=edge'>
+        <title> Gerar ocio</title>
+   
+
+        
+        
+    </head>
+    <body>
+		<h1><div id="show"></div></h1>
+       <button onclick="radom()">Gerar</button>
+	   
+	   <h1><div id="place"></div></h1>
+	   
+	   	  <script type="text/javascript" language="javascript">
+		  var ocio = ["jogar 1 partida", "cantar","ASMR 5 min","Comedia 5 min","Meditar 5 min"];
+		  
+				for (i = 1; i < ocio.length+1; i++) {
+					document.getElementById("show").innerHTML += i+"-"+ ocio[i-1]+"</br>";
+				}
+
+		  function radom(){
+				
+
+				
+				
+				var num = Math.floor(Math.random() * ocio.length);
+				
+				
+				for (i = 0; i < ocio.length; i++) {
+					if(i == num){
+					var rocio = ocio[i];
+					}
+				}
+
+				document.getElementById("place").innerHTML = rocio;
+			}
+		</script>
+    </body>
+</html>

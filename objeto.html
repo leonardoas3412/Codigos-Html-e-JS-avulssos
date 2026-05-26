@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset='utf-8'>
+        <meta http-equiv='X-UA-Compatible' content='IE=edge'>
+        <title> Objeto</title>    
+    </head>
+    <body>		   
+		<script type="text/javascript" language="javascript">
+		 var operacao = new Object();
+		 operacao.nome = "Soma";
+		 operacao.v1 = 5;
+		 operacao.v2 = 10;
+		 
+		 operacao.soma=function(){
+			return this.v1 + this.v2;
+		 } 
+		
+		var soma = operacao.soma();
+		
+		document.write(soma);
+			
+		</script>
+    </body>
+</html>

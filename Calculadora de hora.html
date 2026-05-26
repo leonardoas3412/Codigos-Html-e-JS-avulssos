@@ -1,0 +1,71 @@
+<html>
+<head>
+<title>Calculadora de tempo</title>
+	<script>
+	var t1;
+	var t2;
+	
+	var ti;//tempo inicial
+	var tf;//tempo final(Ou tempo a ser somada)
+	
+	var fm;// Minuto da tempo final
+	var	fh;//Hora da tempo final
+	var im;//Minuto do tempo inicial
+	var ih;//Hora do tempo inicial
+	
+	function r(){
+	
+			t1 = document.getElementById("t1").value;
+			 t2 = document.getElementById("t2").value;
+			 
+			 ti=t1.split(":");
+			 tf=t2.split(":");
+			 
+			 
+			 //v1 = parseFloat(document.getElementById("v1").value);
+			// v2 = parseFloat(document.getElementById("v2").value);
+			
+			
+			fm=parseInt(tf[1]);
+			fh=parseInt(tf[0]);
+			im=parseInt(ti[1]);
+			ih=parseInt(ti[0]);
+		}
+			
+			
+			
+		function soma(){		
+			let sh = fh+ih;//Soma de hora
+			let sm = fm+im;//Soma de minutos
+			//alert(fh);
+			//alert(ih);
+			if(sm>=60){sh=sh+1;sm=sm-60;}
+			if(sh>=24){sh=sh-24;}
+			document.getElementById("place").innerHTML = sh +":"+ sm;
+
+		} 
+		
+		function menos(){		
+			let sh = ih-fh;//Subtração de hora
+			let sm = im-fm;//Subtração de minutos
+			//alert(fh);
+			//alert(ih);
+			if(sm<0){sh=sh-1;sm=60+sm;}//vai ser "+" pois "sm" vai esta negativo e "+" com "-" é "-"
+			if(sh<0){sh=24+sh;}//vai ser "+" pois "sh" vai esta negativo e "+" com "-" é "-"
+			document.getElementById("place").innerHTML = sh +":"+ sm;
+
+		} 
+	</script>
+</head>
+<body>
+<center><h1>Calculadora de tempo<h1></center><br>
+<label>Tempo inicial</label><input id="t1" type="time"onchange="r()"><br>
+<label>Tempo final(ou tempo somado)</label><input id="t2" type="time"onchange="r()"><br>
+
+<button onclick="soma()">+</button>
+<button onclick="menos()">-</button><br>
+
+<div id="place">
+<div>
+</body>
+<html>

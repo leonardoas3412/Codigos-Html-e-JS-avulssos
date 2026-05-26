@@ -1,0 +1,53 @@
+<html>
+	<head>
+	<title>Atalhos de teclado</title>
+	 
+	<script language="JavaScript">
+	function press(key){
+	   if(key==1){alert("Você pressionou as teclas Control+Shift+A");}
+	   if(key==2){alert("Você pressionou as teclas Control+Shift+B");}
+	   if(key==3){alert("Você pressionou as teclas Control+Shift+C");}
+	   if(key==4){alert("Você pressionou as teclas Control+Shift+D");}
+	   
+			
+			//WSAD
+			if(key==87){alert("frente");}
+			if(key==65){alert("esquerda");}
+			if(key==83){alert("Tras");}
+			if(key==68){alert("Direita");}
+			//SETAS	
+			if(key==38){alert("frente");}
+			if(key==37){alert("esquerda");}
+			if(key==40){alert("Tras");}
+			if(key==39){alert("Direita");}	
+	}
+	 
+	function descobre(key){
+	   alert("O código da tecla pressionada é " + key);
+	}
+	</script>
+	<script>
+        function keydownFunction() {
+            document.getElementById("color").style.backgroundColor = "red";
+        };//End function
+        function keyupFunction() {
+            document.getElementById("color").style.backgroundColor = "green";
+        };//End Function
+    </script> 
+	</head>
+	 
+	<body id="color"onKeyDown="press(event.keyCode)">
+		<h1>Teclado</h1> <sub>Com este codigo você pode colocar atalhos de teclado em sua página.</sub>
+		 
+		
+		
+		<p>Utilize a caixa abaixo para descobrir os códigos das teclas para colocar no script. </p>
+		<input id="cmd" name="cmd" type="text" size="50" onKeyPress="descobre(event.keyCode)">
+		<hr>
+		<p>Clique no campo de texto e pressione uma tecla para mudar de cor</p>
+		<input type="text" id="demo" onkeydown="keydownFunction()" onkeyup="keyupFunction()">
+		<hr>
+		<h3>Pressione Control+Shift+A, Control+Shift+B, Control+Shift+C, Control+Shift+D, WSAD ou setas  para ter acesso a funções personalizadas.</h3>
+		 
+	</body>
+</html>

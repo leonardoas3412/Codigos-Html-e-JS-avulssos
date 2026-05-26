@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Count caracter</h1><br>
+    <label>Insert your text here: </label>
+    <textarea id="text"></textarea><br>
+    <label>Insert your caracter: </label>
+    <input type="text" id="caracter"><br>
+    <button onclick="count()">Count</button>
+    <p id="result"></p>
+    <script>
+        function count(){
+            var text = document.getElementById("text").value;
+            var caracter = document.getElementById("caracter").value;
+
+            document.getElementById("result").innerHTML += 'there is '+text+' caracters.';
+        }
+
+    </script>
+</body>
+</html>

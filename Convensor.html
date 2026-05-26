@@ -1,0 +1,126 @@
+<html>
+	<head>	
+	<title>Convensor</title>
+	<style>
+		h1{ text-align: center}
+	</style>
+	<script>
+
+			
+		function calc(){
+
+			//Pega a opção selecionada
+			var s1 = document.getElementById('s1').length; // ta errado, ele não retorna a partir do selecionado, mas todo o select
+			var s2 = document.getElementById('s2').length; 
+			
+			var d= s2-s1;
+
+			alert (s1);
+			//alert (s2);			
+			alert (d);
+
+	
+			//Pega os input
+			var i1 = document.getElementById('i1'); 
+			//var i2 = document.getElementById('i2').value;
+			
+			
+			
+				var r; //Resultado
+				
+				if (d>=0){d =Math.abs(d); d = Math.pow(10, d); r=i1*d;}
+				if (d<0){d =Math.abs(d); d = Math.pow(10, d); r=i1/d;}
+
+				
+			//testa os intens recebidos
+			//alert(s1);
+			//alert(s2);
+			
+			/* cria 2 vetores com medidas de comprimento
+			var comprimentoa =['mm','cm','dm','m','dam','hm','km'];
+			var comprimentob =['mm','cm','dm','m','dam','hm','km'];
+			*/
+			for(c=0;c<=7;c++){
+			
+				c = c+1; 
+				
+				/*Transforma cada medida do select 2 em numero
+				if (s1 == comprimentoa[c]){
+				/
+					comprimentoa[c]=c;	
+					s1=comprimentoa[c];
+				}
+				
+				//Transforma cada medida do select 2 em numero
+				if (s2 == comprimentob[c]){
+					comprimentob[c]=c;	
+					s2=comprimentob[c];
+				}			
+				
+					// distancia entre as medidas
+					var o1 =s1 + c ;
+					 var o2 =s1 - c;
+					 
+				var r; //Resultado
+				
+				if (s2 + c == s1){ c = Math.pow(10, c); r=i1*c;}
+				if (s2 - c == s1){ c = Math.pow(10, c); r=i1/c;}
+				*/
+			}
+			
+			alert(r);
+			document.getElementById('i2').innerHTML=r;
+		}	
+		
+				function test(){
+				var g = document.getElementById('test1').value;
+				var kg = document.getElementById('test2').value;
+				
+				
+				
+				document.getElementById('place1').innerHTML=g*1000;
+				document.getElementById('place2').innerHTML=kg/1000;
+			}
+	</script>
+	</head>
+	<body>
+		<h1>Convensor</h1>
+
+		<h2>Massa<h2>
+		g to Kg<input type="text"id="test1" onkeyup="test()"><div id="place1"></div><br>
+		kg to g<input type="text"id="test2" onkeyup="test()"><div id="place2"></div>
+		<h2>Comprimento<h2>	
+		<select id="s1">
+			<option>mm</option>
+			<option>cm</option>
+			<option>dm</option>
+			<option selected>m</option>
+			<option>dam</option>
+			<option>hm</option>
+			<option>Km</option>
+		</select>	
+				<input type="text" id="i1" >
+				<label>to</label>
+		<select id="s2">
+			<option>mm</option>
+			<option>cm</option>
+			<option>dm</option>
+			<option>m</option>
+			<option>dam</option>
+			<option>hm</option>
+			<option selected>Km</option>
+		</select>
+			<input type="text" id="i2">
+			
+			<button onclick="calc()">ok</button>
+		<h2>Liquido<h2>
+		<h2><h2>
+		<h2><h2>
+		<h2><h2>
+		<!--<h2><h2>-->
+		
+		<div id="p"></div>
+		
+		
+	</body>
+</html>

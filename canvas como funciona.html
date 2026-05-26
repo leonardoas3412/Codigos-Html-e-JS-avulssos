@@ -1,0 +1,34 @@
+<!DOCTYPE>
+<html>
+	<head>
+		<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+		<title>canvas</title>
+
+		<script language="JavaScript">
+			var andar=10;
+			function draw(){
+				var canvas = document.getElementById('tela');
+				var contexto = canvas.getContext('2d');
+				
+				
+				contexto.fillStyle = 'green';
+				contexto.fillRect(0, 0, 150, 150);
+			
+			}
+
+		</script>
+		<style> 
+			canvas {
+			border:solid;
+			}
+		</style>
+	</head>
+
+	<body onload="draw()">
+
+		<canvas id="tela" height="500" width="600"></canvas>
+		
+		
+		
+	</body>
+</html>
